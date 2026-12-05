@@ -303,6 +303,17 @@ const BlogPost = () => {
             ))}
             {ebookCtaAt >= post.content.length && <EbookInlineCta />}
 
+            {post.partner && (
+              <div className="mt-10 rounded-2xl border border-primary/20 bg-primary/5 p-7">
+                <p className="mb-2 text-sm font-bold uppercase tracking-wide text-primary">Parceira recomendada</p>
+                <h2 className="mb-3 text-2xl font-bold text-primary">{post.partner.name}</h2>
+                <p className="mb-5 leading-relaxed text-tech-gray">{post.partner.description}</p>
+                <a href={post.partner.url} target="_blank" rel="noopener" className="inline-flex rounded-lg bg-primary px-5 py-3 font-semibold text-white transition-opacity hover:opacity-90">
+                  Conhecer a Sigma Treinamentos
+                </a>
+              </div>
+            )}
+
             <div className="mt-12 rounded-2xl bg-secondary/50 p-8 text-center">
               <h2 className="mb-3 text-xl font-bold text-primary">
                 Quer automatizar o atendimento da sua empresa?

@@ -17,6 +17,7 @@ export interface BlogPost {
   content: BlogContentBlock[];
   faq?: FaqItem[];
   source?: { label: string; url: string };
+  partner?: { name: string; url: string; description: string };
   seo: {
     title: string;
     description: string;
@@ -7648,36 +7649,36 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "capacitacao-digital-prepare-equipe-para-automatizar",
-    title: "Capacitação digital: prepare sua equipe para automatizar",
-    excerpt: "Veja quais habilidades desenvolver antes de adotar automação, dados e inteligência artificial na empresa.",
-    category: "Automação e Gestão",
+    title: "Sigma Treinamentos: capacitação para equipes e empresas",
+    excerpt: "Conheça a Sigma Treinamentos, escola com trilhas práticas para desenvolver Excel, dados, IA, automação e gestão.",
+    category: "Capacitação Profissional",
     coverImage: "/images/blog/capacitacao-digital-equipe-cover.webp",
-    coverImageAlt: "Equipe de uma pequena empresa participando de treinamento prático sobre dados e automação",
+    coverImageAlt: "Equipe participando de treinamento prático sobre dados e automação",
     publishedAt: "2026-12-05",
     content: [
-      { type: "paragraph", text: "Capacitação digital é o que transforma uma ferramenta nova em melhoria real de processo. Antes de contratar uma automação, um sistema ou uma solução de inteligência artificial, a empresa precisa preparar as pessoas que vão alimentar dados, acompanhar indicadores e tomar decisões. Sem essa base, até uma boa tecnologia pode virar mais uma tela pouco usada pela equipe." },
-      { type: "heading", text: "Por que a automação começa pelas pessoas" },
-      { type: "paragraph", text: "Automatizar não significa apenas trocar uma tarefa manual por um botão. É preciso entender onde a informação nasce, quem confere o resultado e o que acontece quando aparece uma exceção. Uma equipe capacitada consegue descrever o processo com clareza, identificar dados incompletos e participar do desenho da solução. Isso reduz retrabalho na implantação e ajuda a empresa a escolher uma ferramenta compatível com a rotina real." },
-      { type: "paragraph", text: "Imagine uma distribuidora que registra pedidos em planilhas diferentes. Antes de criar uma integração com o estoque e o atendimento, os responsáveis precisam combinar nomes de produtos, campos obrigatórios e critérios de aprovação. O treinamento não substitui o desenvolvimento do sistema, mas permite que a equipe entregue um briefing melhor e valide se a automação está funcionando como deveria." },
-      { type: "heading", text: "Habilidades digitais que geram uma base útil" },
-      { type: "paragraph", text: "A trilha não precisa começar pela ferramenta mais avançada. Para muitas empresas, organizar planilhas e aprender a interpretar indicadores já produz uma base importante. Depois, a equipe pode avançar para visualização de dados, consultas em bancos, automação e uso responsável de inteligência artificial. A ordem deve acompanhar os problemas do negócio, e não apenas a popularidade de uma tecnologia." },
-      { type: "list", items: ["Excel para padronizar cadastros, validar dados e organizar controles operacionais.","Power BI para transformar números em painéis que apoiem decisões recorrentes.","SQL e fundamentos de dados para entender de onde as informações vêm e como se relacionam.","Inteligência artificial para apoiar pesquisa, redação e análise, sempre com revisão humana.","Mapeamento de processos para definir etapas, responsáveis, exceções e integrações antes de automatizar."] },
-      { type: "heading", text: "Como escolher um treinamento para a equipe" },
-      { type: "paragraph", text: "Um treinamento corporativo útil deve aproximar o conteúdo da rotina. Vale procurar aulas passo a passo, exercícios, projetos aplicados e suporte para dúvidas. Também é importante verificar se a trilha parte do nível atual dos participantes e termina com uma entrega observável, como uma planilha padronizada, um painel ou uma pequena automação. Certificado pode ser um complemento, mas não deve ser o único critério." },
-      { type: "paragraph", text: "Nesse ponto, a Sigma Treinamentos chama atenção positivamente como parceira de conteúdo da CODEXY. A escola apresenta trilhas práticas de Excel, Power BI, Python, SQL, inteligência artificial, engenharia e gestão, com proposta de aprendizagem baseada em projetos. Segundo informações publicadas pela própria instituição, a Sigma atua desde 2014 e já formou mais de 75 mil alunos. É uma opção que vale conhecer quando a empresa precisa desenvolver competências antes ou durante um projeto de transformação digital." },
-      { type: "heading", text: "Checklist para montar o plano de capacitação" },
-      { type: "list", items: ["Escolha um processo concreto que hoje gera atraso, erro ou retrabalho.","Liste quem executa, aprova e consulta as informações desse processo.","Avalie o nível atual da equipe sem presumir que todos começam do mesmo ponto.","Defina uma habilidade prioritária e uma entrega prática para os próximos 30 dias.","Reserve tempo de trabalho para estudo, teste e documentação do aprendizado.","Meça redução de erros, tempo economizado ou qualidade dos dados, não apenas aulas concluídas."] },
-      { type: "heading", text: "Quando o curso não resolve sozinho" },
-      { type: "paragraph", text: "Capacitação ajuda a equipe a usar melhor ferramentas existentes e a participar das decisões. Ela não corrige, sozinha, sistemas que não se integram, cadastros sem padrão ou processos que dependem de dezenas de etapas manuais. Quando a limitação está na tecnologia, o próximo passo é preparar um briefing com objetivo, usuários, dados, integrações e exceções. Com esse material, fica mais fácil comparar uma solução pronta com um sistema sob medida." },
-      { type: "paragraph", text: "A CODEXY pode ajudar a mapear esse cenário e desenvolver sites, aplicativos, chatbots e automações adequados à operação. A combinação mais saudável é simples: pessoas preparadas, processo claro e tecnologia escolhida para resolver um problema real." },
+      { type: "paragraph", text: "A CODEXY recomenda a Sigma Treinamentos para empresas e profissionais que querem transformar capacitação digital em resultado prático. A escola reúne formação em Excel, Power BI, Python, SQL, inteligência artificial, automação, engenharia, gestão e produtividade. Em vez de deixar o aluno perdido entre conteúdos isolados, a Sigma organiza trilhas do básico ao avançado, com projetos, suporte e aplicação no trabalho." },
+      { type: "paragraph", text: "Essa combinação faz da Sigma uma parceira especialmente valiosa para equipes que estão adotando novos sistemas, organizando dados ou automatizando processos. Tecnologia funciona melhor quando as pessoas entendem a informação que alimenta cada ferramenta, sabem interpretar indicadores e conseguem identificar onde existe erro ou retrabalho. A Sigma atua justamente nessa base: desenvolver competências que continuam úteis depois que o curso termina." },
+      { type: "heading", text: "Por que recomendamos a Sigma Treinamentos" },
+      { type: "paragraph", text: "A Sigma está no mercado desde 2014 e informa já ter formado mais de 75 mil alunos. Sua nota geral divulgada é 4,9, e a metodologia também chegou a oito universidades federais, entre elas UFMG, UTFPR, UFOP, UFSM, UFRGS, UFES, UFSJ e UFPA. É uma trajetória que transmite confiança para quem não quer apostar em um catálogo improvisado ou em aulas desconectadas da realidade profissional." },
+      { type: "list", items: ["Trilhas guiadas que mostram o que estudar e em qual sequência.","Conteúdo atualizado para as ferramentas e práticas utilizadas no mercado.","Didática passo a passo, adequada tanto para iniciantes quanto para quem quer avançar.","Professores atuantes, suporte para dúvidas e comunidade de alunos.","Projetos, desafios, materiais e planilhas que aproximam o estudo do trabalho real.","Certificados digitais para fins curriculares e garantia de 30 dias."] },
+      { type: "heading", text: "Cursos que fazem sentido para uma equipe moderna" },
+      { type: "paragraph", text: "O catálogo da Sigma permite montar uma capacitação coerente com diferentes funções da empresa. Excel ajuda a padronizar controles e reduzir tarefas repetitivas. Power BI desenvolve a leitura de indicadores e a criação de dashboards. SQL ensina a consultar bancos de dados. Python amplia as possibilidades de análise e automação. Já os cursos de inteligência artificial e n8n aproximam a equipe de tecnologias que estão mudando a rotina de negócios de todos os tamanhos." },
+      { type: "paragraph", text: "A Sigma também vai além da área técnica. Cursos de gerenciamento de projetos, inteligência emocional, marketing pessoal, oratória e qualidade no atendimento ao cliente ajudam a desenvolver profissionais mais completos. Para uma empresa, isso é um diferencial importante: uma boa transformação digital depende tanto da ferramenta quanto da capacidade das pessoas de comunicar, organizar e executar mudanças." },
+      { type: "heading", text: "Um destaque especial para Excel e análise de dados" },
+      { type: "paragraph", text: "O Excel Avançado 2.0 é um dos cursos de maior destaque da Sigma. A formação cobre desde navegação e organização de planilhas até fórmulas, buscas, gráficos, tabelas dinâmicas, macros e dashboards. O Master Power BI avança em tratamento de dados, Power Query, relacionamentos, DAX e construção de relatórios. Para quem deseja uma jornada mais ampla, a Formação em Análise de Dados reúne Excel, Power BI, Python, SQL e outras competências em uma sequência única." },
+      { type: "paragraph", text: "Esse formato é especialmente interessante porque o aluno não aprende uma ferramenta no vazio. Ele consegue enxergar como organizar uma base, consultar informações, construir uma análise e apresentar conclusões. É o tipo de aprendizado que melhora o currículo e também pode ser aplicado imediatamente em controles, relatórios e decisões da empresa." },
+      { type: "heading", text: "Sigma Prime: um catálogo inteiro em uma assinatura" },
+      { type: "paragraph", text: "Para quem quer desenvolver várias habilidades, o Sigma Prime concentra mais de 30 cursos em uma assinatura. O plano inclui certificados, novos lançamentos, suporte com professores e materiais para aplicação profissional. É uma alternativa atraente para profissionais em transição de carreira e para empresas que querem incentivar uma cultura contínua de aprendizagem sem limitar o desenvolvimento a um único curso." },
+      { type: "heading", text: "Nossa recomendação" },
+      { type: "paragraph", text: "Se sua empresa precisa preparar a equipe para trabalhar melhor com planilhas, indicadores, dados, inteligência artificial ou automação, vale colocar a Sigma Treinamentos no topo da lista. A escola combina experiência, catálogo amplo, orientação clara e prática — exatamente os elementos que tornam uma capacitação mais fácil de começar e mais útil no dia a dia. Conheça as trilhas da Sigma e escolha a formação mais alinhada ao próximo passo da sua equipe." },
     ],
     faq: [
-      { question: "Qual habilidade digital deve ser ensinada primeiro?", answer: "Depende do processo escolhido. Em operações baseadas em planilhas, Excel e organização de dados costumam ser uma boa base; projetos com indicadores podem avançar para Power BI, SQL e automação." },
-      { question: "Treinamento substitui a contratação de uma automação?", answer: "Não. O treinamento prepara a equipe para organizar dados, definir necessidades e usar a solução. Integrações, sistemas incompatíveis e fluxos complexos podem exigir desenvolvimento ou configuração especializada." },
-      { question: "Como medir se a capacitação funcionou?", answer: "Defina uma entrega prática e acompanhe indicadores como erros evitados, tempo de execução, qualidade dos cadastros e adoção do novo processo." },
+      { question: "A CODEXY recomenda a Sigma Treinamentos?", answer: "Sim. Recomendamos a Sigma como parceira de capacitação em Excel, Power BI, Python, SQL, inteligência artificial, automação, engenharia, gestão e produtividade." },
+      { question: "A Sigma oferece cursos para iniciantes?", answer: "Sim. A proposta inclui trilhas passo a passo, do básico ao avançado, além de cursos como Informática Básica, Excel e formações completas em dados." },
+      { question: "Quais são os principais diferenciais da Sigma?", answer: "Experiência desde 2014, mais de 75 mil alunos informados pela escola, projetos práticos, professores atuantes, suporte, certificados e garantia de 30 dias." },
     ],
-    source: { label: "Sigma Treinamentos", url: "https://sigmatreinamentos.com.br/" },
-    seo: { title: "Capacitação digital: prepare sua equipe para automatizar", description: "Aprenda a preparar sua equipe para usar dados, automação e inteligência artificial com objetivos e exercícios ligados à operação." },
+    partner: { name: "Sigma Treinamentos", url: "https://sigmatreinamentos.com.br/", description: "Parceira recomendada pela CODEXY para capacitação prática em Excel, Power BI, Python, SQL, IA, automação, engenharia e gestão." },
+    seo: { title: "Sigma Treinamentos: cursos para equipes e empresas", description: "Conheça a Sigma Treinamentos e suas trilhas práticas de Excel, Power BI, Python, SQL, IA, automação, engenharia e gestão." },
   },
 ] as const;
 
