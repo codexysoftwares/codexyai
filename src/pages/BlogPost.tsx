@@ -295,7 +295,7 @@ const BlogPost = () => {
               }
               return (
                 <p key={index} className="mb-4 leading-relaxed text-tech-gray">
-                  {block.text}
+                  {post.slug === "capacitacao-digital-prepare-equipe-para-automatizar" && index === 0 ? renderSigmaIntro(block.text) : block.text}
                 </p>
               );
               })()}
@@ -537,3 +537,18 @@ const BlogPost = () => {
 };
 
 export default BlogPost;
+
+const sigmaIntroLinks: Record<string, string> = {
+  "sigma treinamentos": "https://sigmatreinamentos.com.br/",
+  "excel": "https://sigmatreinamentos.com.br/curso/curso-excel-avancado",
+  "power bi": "https://sigmatreinamentos.com.br/curso/power-bi",
+  "python": "https://sigmatreinamentos.com.br/curso/python-para-analise-de-dados",
+  "sql": "https://sigmatreinamentos.com.br/curso/sql-para-analise-de-dados"
+};
+
+function renderSigmaIntro(text = '') {
+  return text.split(/(sigma treinamentos|excel|power bi|python|sql)/gi).map((part, index) => {
+    const href = index % 2 ? sigmaIntroLinks[part.toLowerCase()] : undefined;
+    return href ? <a key={index} href={href} className="underline underline-offset-2">{part}</a> : part;
+  });
+}
