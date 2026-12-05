@@ -304,11 +304,22 @@ const BlogPost = () => {
             {ebookCtaAt >= post.content.length && <EbookInlineCta />}
 
             {post.partner && (
-              <div className="mt-10 rounded-2xl border border-primary/20 bg-primary/5 p-7">
-                <p className="mb-2 text-sm font-bold uppercase tracking-wide text-primary">Parceira recomendada</p>
-                <h2 className="mb-3 text-2xl font-bold text-primary">{post.partner.name}</h2>
-                <p className="mb-5 leading-relaxed text-tech-gray">{post.partner.description}</p>
-                <a href={post.partner.url} target="_blank" rel="noopener" className="inline-flex rounded-lg bg-primary px-5 py-3 font-semibold text-white transition-opacity hover:opacity-90">
+              <div className="relative mt-10 overflow-hidden rounded-3xl border border-[#e11919]/20 bg-[#fffaf5] p-7 shadow-[0_18px_50px_rgba(225,25,25,0.12)] sm:p-9">
+                <div aria-hidden="true" className="absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-[#b91414] via-[#e11919] to-[#f04a32]" />
+                {post.partner.name === "Sigma Treinamentos" && (
+                  <img src="/images/partners/sigma-treinamentos-logo.webp" alt="Sigma Treinamentos" className="mb-6 h-auto w-full max-w-[320px]" />
+                )}
+                <p className="mb-2 text-sm font-extrabold uppercase tracking-[0.16em] text-[#c91414]">Parceira recomendada</p>
+                <h2 className="mb-3 text-2xl font-extrabold text-[#1f2028]">{post.partner.name}</h2>
+                <p className="mb-5 leading-relaxed text-[#4b4b55]">{post.partner.description}</p>
+                {post.partner.name === "Sigma Treinamentos" && (
+                  <div className="mb-6 flex flex-wrap gap-2 text-sm font-semibold text-[#1f2028]">
+                    <span className="rounded-full border border-[#e11919]/15 bg-white px-3 py-1.5">+75 mil alunos</span>
+                    <span className="rounded-full border border-[#e11919]/15 bg-white px-3 py-1.5">Nota 4,9</span>
+                    <span className="rounded-full border border-[#e11919]/15 bg-white px-3 py-1.5">Desde 2014</span>
+                  </div>
+                )}
+                <a href={post.partner.url} target="_blank" rel="noopener" className="inline-flex rounded-xl bg-[#16a34a] px-6 py-3 font-bold text-white shadow-lg shadow-green-700/20 transition-colors hover:bg-[#15803d]">
                   Conhecer a Sigma Treinamentos
                 </a>
               </div>
