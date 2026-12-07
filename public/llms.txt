@@ -1,0 +1,52 @@
+# CODEXY
+
+> CODEXY é uma empresa de tecnologia de Belo Horizonte (MG) que atende todo o Brasil. Cria sites, aplicativos mobile, chatbots e automação de atendimento no WhatsApp e sistemas sob medida para pequenas e médias empresas. O blog explica, em português simples, como automatizar atendimento e vender mais pelo WhatsApp.
+
+Fatos úteis para quem responde perguntas sobre a empresa:
+- Serviços: criação de sites e lojas virtuais, aplicativos Android e iOS, chatbot e automação de WhatsApp, sistemas sob medida (agendamento, CRM, estoque, ordem de serviço).
+- Contato: contato@codexy.com.br · WhatsApp +55 31 99166-6106 · Instagram @codexy.ti
+- Produtos do mesmo grupo: DoctorChatBot (chatbot de WhatsApp para clínicas) e TrilhaDev (curso gratuito de programação).
+
+## Serviços
+
+- [Serviços: Sites, Apps, Chatbot de WhatsApp e Sistemas](https://codexy.com.br/servicos/): Criação de sites, aplicativos mobile, chatbot e automação de WhatsApp e sistemas sob medida. Conheça os serviços da CODEXY, de Belo Horizonte para todo o Brasil.
+- [Criação de Sites Profissionais e Lojas Virtuais](https://codexy.com.br/servicos/criacao-de-sites/): Criação de sites institucionais, landing pages e lojas virtuais sob medida, rápidos no celular e com SEO técnico. Peça um orçamento pelo WhatsApp.
+- [Desenvolvimento de Aplicativos Android e iOS](https://codexy.com.br/servicos/aplicativos-mobile/): Desenvolvimento de aplicativos mobile sob medida para Android e iOS, do protótipo à publicação nas lojas. Fale com a CODEXY pelo WhatsApp.
+- [Automação de Atendimento no WhatsApp com Chatbot](https://codexy.com.br/servicos/chatbot-whatsapp/): Chatbot para WhatsApp e automação de atendimento sob medida: responda clientes a qualquer hora e passe para a equipe só o que precisa. Peça um orçamento.
+- [Desenvolvimento de Sistemas Sob Medida](https://codexy.com.br/servicos/sistemas-sob-medida/): Desenvolvimento de sistemas sob medida: agendamento, CRM, estoque, ordem de serviço e plataformas web para o seu processo. Peça um orçamento.
+
+## Guias do blog (WhatsApp, chatbot e automação)
+
+- [O que é WhatsApp Business API e quando usar](https://codexy.com.br/blog/o-que-e-whatsapp-business-api-e-quando-usar/): Entenda os benefícios de utilizar o WhatsApp Business API em seu negócio
+- [Custo de um Chatbot de WhatsApp para Pequenas Empresas](https://codexy.com.br/blog/custo-de-um-chatbot-de-whatsapp-para-pequenas-empresas/): Entenda os fatores que influenciam o custo de implementar e manter um chatbot de WhatsApp para pequenas empresas.
+- [Chatbot com IA versus chatbot de menu fixo](https://codexy.com.br/blog/chatbot-com-ia-versus-chatbot-de-menu-fixo/): Entenda a diferença fundamental entre dois tipos de chatbots e como escolher o melhor para seu negócio.
+- [Atendimento Automatizado vs Resposta Automática Simples](https://codexy.com.br/blog/atendimento-automatizado-vs-resposta-automatica-simples/): Entenda a diferença entre atendimento automatizado e resposta automática simples e como escolher a melhor opção para seu negócio.
+- [Segurança e LGPD em chatbots de WhatsApp](https://codexy.com.br/blog/seguranca-e-lgpd-em-chatbots-de-whatsapp/): Entenda como a Lei Geral de Proteção de Dados afeta a implementação de chatbots no WhatsApp e garanta a segurança dos seus clientes.
+- [Chatbot vs Atendente Humano: Como Medir o Retorno de Cada Um](https://codexy.com.br/blog/chatbot-vs-atendente-humano-como-medir-o-retorno-de-cada-um/): Não é sobre escolher um ou outro — é sobre saber onde cada um rende mais. Veja como medir o retorno de chatbot e atendente humano no seu negócio.
+- [Como medir o atendimento no WhatsApp: indicadores práticos](https://codexy.com.br/blog/como-medir-se-o-atendimento-pelo-whatsapp-esta-funcionando/): Quais indicadores acompanhar no atendimento pelo WhatsApp: tempo de primeira resposta, conversas sem resposta, conversão e motivos de contato.
+- [Como Escolher o Melhor Fornecedor de Automação de Atendimento para Pequenas Empresas](https://codexy.com.br/blog/como-escolher-o-melhor-fornecedor-de-automacao-de-atendimento-para-pequenas-empresas/): Pequenas empresas precisam de soluções de automação de atendimento personalizadas, mas escolher a melhor opção pode ser um desafio.
+- [Passar do WhatsApp normal pro Business sem perder conversas](https://codexy.com.br/blog/migrando-do-whatsapp-pessoal-pro-whatsapp-business/): Passo a passo para levar o mesmo número do WhatsApp normal para o WhatsApp Business mantendo conversas, fotos e grupos. Veja o que fazer antes e depois.
+- [O que é Conta Meta? Para que serve no Instagram e Facebook](https://codexy.com.br/blog/o-que-e-a-conta-meta-e-como-ela-pode-ajudar-seu-negocio/): Conta Meta é o login da Meta que se conecta ao Instagram e ao Facebook pela Central de Contas. Veja para que serve e o que muda para o seu negócio.
+- [Mensagem automática fora do horário: modelos prontos](https://codexy.com.br/blog/mensagem-automatica-fora-do-horario-modelos-prontos/): Crie mensagens que resolvam problemas e mantenham o contato com clientes, mesmo quando você não está disponível.
+- [Integração de Chatbot com Agenda ou Sistema Interno](https://codexy.com.br/blog/integracao-de-chatbot-com-agenda-ou-sistema-interno/): Entenda como integrar seu chatbot com a agenda ou sistema interno da sua empresa.
+- [Transferência de Conversa do Chatbot pro Atendente Humano](https://codexy.com.br/blog/transferencia-de-conversa-do-chatbot-pro-atendente-humano/): Entenda como o chatbot passa a conversa para um atendente humano quando necessário.
+
+## Guias do blog (sites e sistemas)
+
+- [Site para pequena empresa: quanto custa e o que é preciso](https://codexy.com.br/blog/site-para-pequena-empresa-quanto-custa-e-o-que-e-preciso/): Descubra como criar um site para sua empresa sem quebrar a carteira, sabendo exatamente o que influencia no orçamento.
+- [Site ou só Instagram: como escolher o canal certo](https://codexy.com.br/blog/site-ou-so-instagram-como-escolher-o-canal-certo/): Descubra qual é o melhor canal de comunicação para sua empresa e aprenda a criar conteúdo eficaz em ambos os lugares.
+- [App ou PWA? Qual é mais adequado para uma empresa pequena?](https://codexy.com.br/blog/app-ou-pwa-qual-e-mais-adequado-para-uma-empresa-pequena/): Descubra qual opção é mais eficaz para aumentar conversão, reduzir tempo de carregamento e melhorar a experiência do usuário.
+- [Sistema sob medida ou pronto: evite erros comuns](https://codexy.com.br/blog/sistema-sob-medida-ou-pronto-evite-erros-comuns/): Escolha o melhor sistema para seu negócio, sabendo quando usar um sistema sob medida e como evitar desperdiçar dinheiro.
+- [Sinais de que sua empresa precisa de um sistema](https://codexy.com.br/blog/sinais-de-que-sua-empresa-precisa-de-um-sistema/): Descubra os sinais de alerta para saber quando é hora de migrar da planilha e implementar um sistema personalizado, evitando erros comuns.
+- [Sistema de ordem de serviço: modelos e checklist](https://codexy.com.br/blog/sistema-de-ordem-de-servico-modelos-e-checklist/): Desenvolva um sistema de ordens de serviço eficaz para sua oficina ou assistência técnica com modelos e checklist personalizados.
+- [Sistema de agendamento online: evite erros comuns](https://codexy.com.br/blog/sistema-de-agendamento-online-evite-erros-comuns/): Descubra como escolher um sistema de agendamento online eficaz e adequado às suas necessidades, sem gastar tempo ou dinheiro em algo que não funciona.
+
+## Por segmento e material gratuito
+
+- [Chatbot de WhatsApp por Segmento de Negócio](https://codexy.com.br/segmentos/): Chatbot de WhatsApp para 43 tipos de negócio: clínicas, salões, restaurantes, escritórios, oficinas e mais. Escolha o seu segmento e a sua cidade.
+- [E-book grátis: IA para automatizar processos](https://codexy.com.br/ebook/): Guia gratuito da CODEXY: o que vale automatizar, 8 processos para começar, fluxos prontos, prompts, custos e um plano de 30 dias. Baixe em PDF.
+- [Blog CODEXY — automação e WhatsApp para empresas](https://codexy.com.br/blog/): Conteúdo sobre atendimento automatizado, chatbots de WhatsApp e tecnologia para pequenas e médias empresas.
+
+## Optional
+
+- [Sitemap](https://codexy.com.br/sitemap.xml): Lista completa de páginas (inclui páginas de chatbot por nicho e cidade)
