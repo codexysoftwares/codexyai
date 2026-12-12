@@ -7,6 +7,7 @@ import { HelmetProvider } from "react-helmet-async";
 import type { ReactNode } from "react";
 import { MotionConfig } from "framer-motion";
 import Index from "./pages/Index";
+import Monte from "./pages/Monte";
 import NotFound from "./pages/NotFound";
 import PoliticaPrivacidade from "./pages/politica-privacidade";
 import TermosUso from "./pages/termos-uso";
@@ -53,6 +54,7 @@ export const AppRoutes = () => (
   <>
     <Routes>
       <Route path="/" element={<Index />} />
+      <Route path="/monte" element={<Monte />} />
       <Route path="/politica-privacidade" element={<PoliticaPrivacidade />} />
       <Route path="/termos-uso" element={<TermosUso />} />
       <Route path="/cookies" element={<Cookies />} />

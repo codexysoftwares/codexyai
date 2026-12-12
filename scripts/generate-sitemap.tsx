@@ -19,6 +19,7 @@ const BUILD_DATE = "2026-11-09";
 
 const staticRoutes: SitemapRoute[] = [
   { path: "/", priority: "1.0", lastmod: BUILD_DATE },
+  { path: "/monte/", priority: "0.8", lastmod: BUILD_DATE },
   { path: "/servicos/", priority: "0.9", lastmod: BUILD_DATE },
   ...servicePages.map((service) => ({
     path: `/servicos/${service.slug}/`,

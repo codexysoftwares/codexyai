@@ -1,9 +1,12 @@
-import { buildWhatsAppUrl } from "@/lib/whatsapp";
+import { buildWhatsAppUrl, MONTE_MESSAGE } from "@/lib/whatsapp";
+import { useLocation } from "react-router-dom";
 
 const WhatsAppFloatButton = () => {
+  const { pathname } = useLocation();
+  const message = /^\/monte\/?$/.test(pathname) ? MONTE_MESSAGE : "Olá! Vim pelo site e gostaria de saber mais sobre a Codexy.";
   return (
     <a
-      href={buildWhatsAppUrl("Olá! Vim pelo site e gostaria de saber mais sobre a Codexy.")}
+      href={buildWhatsAppUrl(message)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Falar no WhatsApp"

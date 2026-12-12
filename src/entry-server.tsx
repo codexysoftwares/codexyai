@@ -10,6 +10,7 @@ import { segments } from "./data/segments";
 
 export const prerenderRoutes = [
   "/",
+  "/monte",
   "/politica-privacidade",
   "/termos-uso",
   "/cookies",
