@@ -1,3 +1,4 @@
+import { visual } from '../editorialCases.mjs'
 import { Fragment, type ReactNode } from "react";
 import { useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -269,6 +270,7 @@ const BlogPost = () => {
 
         <div className="grid gap-10 lg:grid-cols-[1fr_320px]">
           <article className="min-w-0">
+            {visual(post.slug) && <div dangerouslySetInnerHTML={{ __html: visual(post.slug) }} />}
             {post.content.map((block, index) => (
               <Fragment key={index}>
               {index === ebookCtaAt && <EbookInlineCta />}
