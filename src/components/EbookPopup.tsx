@@ -15,7 +15,8 @@ import EbookForm, { EBOOK_STORAGE_KEY } from "@/components/ebook/EbookForm";
  * O formulário (EbookForm) é o mesmo da página /ebook/, onde o popup não aparece.
  */
 
-const HIDDEN_PATHS = ["/politica-privacidade", "/termos-uso", "/cookies", "/preview", "/ebook"];
+// Só aparece em páginas orgânicas (blog e páginas de busca). Home, serviços, Montê etc. ficam limpas.
+const ALLOWED_PATHS = ["/blog", "/informacoes"];
 
 const SNOOZE_DAYS = 14;
 const MIN_DELAY_MS = 10_000;
@@ -46,7 +47,7 @@ export default function EbookPopup() {
   const [stage, setStage] = useState<Stage>("hidden");
   const [done, setDone] = useState(false);
 
-  const blocked = HIDDEN_PATHS.some((p) => pathname.startsWith(p));
+  const blocked = !ALLOWED_PATHS.some((p) => pathname === p || pathname.startsWith(p + "/"));
 
   useEffect(() => setMounted(true), []);
 
