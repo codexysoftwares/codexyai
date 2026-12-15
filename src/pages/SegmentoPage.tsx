@@ -1,6 +1,6 @@
 import { useParams } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
-import { CheckCircle2, MapPin } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 import NotFound from "@/pages/NotFound";
 import SiteLayout from "@/components/landing/SiteLayout";
 import PageHero from "@/components/landing/PageHero";
@@ -27,11 +27,11 @@ const SegmentoPage = () => {
     );
   }
 
-  const { name, sample, cities, byUf } = segment;
+  const { name, sample } = segment;
   const lower = name.toLowerCase();
   const pageUrl = `${SITE_URL}/segmentos/${segment.slug}/`;
   const title = `Chatbot de WhatsApp para ${name} | CODEXY`;
-  const description = `Veja como um chatbot de WhatsApp organiza o atendimento de ${lower} e escolha a sua cidade entre as ${cities.length} atendidas pela CODEXY.`;
+  const description = `Veja como um chatbot de WhatsApp organiza o atendimento de ${lower}: o que trava, o que o chatbot resolve e como a CODEXY implanta.`;
   const whatsappMessage = `Olá! Vi a página de chatbot para ${lower} da CODEXY e quero conversar sobre automatizar o meu atendimento.`;
   const ogImage = new URL(sample.seo.ogImage ?? "/logo.png", SITE_URL).toString();
   const posts = selectRelatedBlogPosts(getAllBlogPosts(), { title: `${name} chatbot whatsapp`, excerpt: sample.subheadline }, { limit: 3 });
@@ -43,7 +43,7 @@ const SegmentoPage = () => {
     },
     {
       question: `A CODEXY atende ${lower} na minha cidade?`,
-      answer: `A CODEXY atende empresas de todo o Brasil de forma remota. Nesta página você encontra ${cities.length} cidades com conteúdo específico sobre o segmento. Se a sua não estiver na lista, o atendimento funciona do mesmo jeito: é só chamar no WhatsApp.`,
+      answer: `A CODEXY atende empresas de todo o Brasil de forma remota. Implantação, treinamento e suporte são feitos a distância: é só chamar no WhatsApp.`,
     },
     {
       question: "Quanto custa implantar o chatbot?",
@@ -61,16 +61,6 @@ const SegmentoPage = () => {
         name: title,
         description,
         isPartOf: { "@type": "WebSite", name: "CODEXY", url: `${SITE_URL}/` },
-        mainEntity: {
-          "@type": "ItemList",
-          numberOfItems: cities.length,
-          itemListElement: cities.map((city, i) => ({
-            "@type": "ListItem",
-            position: i + 1,
-            name: `${name} em ${city.label}, ${city.uf}`,
-            url: `${SITE_URL}/informacoes/${city.pageSlug}/`,
-          })),
-        },
       },
       {
         "@type": "BreadcrumbList",
@@ -151,40 +141,6 @@ const SegmentoPage = () => {
                   ))}
                 </ul>
               </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="bg-secondary/40 py-14 sm:py-20" id="cidades">
-          <div className="container mx-auto px-4 sm:px-6">
-            <h2 className="mb-3 text-center text-2xl font-bold text-primary sm:text-3xl">
-              Chatbot para {lower} por cidade
-            </h2>
-            <p className="mx-auto mb-10 max-w-2xl text-center text-tech-gray">
-              Escolha a sua cidade para ver os dados do mercado local de {lower} e como o atendimento por WhatsApp se
-              encaixa nele.
-            </p>
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-              {byUf.map((group) => (
-                <div key={group.uf}>
-                  <h3 className="mb-3 flex items-center gap-2 font-bold text-primary">
-                    <MapPin className="h-4 w-4 text-accent" aria-hidden="true" />
-                    {group.uf}
-                  </h3>
-                  <ul className="space-y-1.5">
-                    {group.cities.map((city) => (
-                      <li key={city.pageSlug}>
-                        <a
-                          href={`/informacoes/${city.pageSlug}/`}
-                          className="text-tech-gray underline-offset-4 hover:text-accent hover:underline"
-                        >
-                          {name} em {city.label}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
             </div>
           </div>
         </section>

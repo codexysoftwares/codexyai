@@ -492,10 +492,10 @@ const BlogPost = () => {
                   {relatedServicePages.map((page) => (
                     <li key={page.slug}>
                       <a
-                        href={`/informacoes/${page.slug}/`}
+                        href={`/segmentos/${page.nicheSlug}/`}
                         className="text-tech-gray transition-colors hover:text-primary hover:underline"
                       >
-                        Chatbot para {page.niche.toLowerCase()} em São Paulo
+                        Chatbot para {page.niche.toLowerCase()}
                       </a>
                     </li>
                   ))}

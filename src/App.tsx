@@ -12,7 +12,6 @@ import NotFound from "./pages/NotFound";
 import PoliticaPrivacidade from "./pages/politica-privacidade";
 import TermosUso from "./pages/termos-uso";
 import Cookies from "./pages/cookies";
-import InformacoesLandingPage from "./pages/InformacoesLandingPage";
 import BlogIndex from "./pages/BlogIndex";
 import BlogPost from "./pages/BlogPost";
 import ParceiroDoctorChatbot from "./pages/ParceiroDoctorChatbot";
@@ -64,7 +63,6 @@ export const AppRoutes = () => (
       <Route path="/servicos/:slug" element={<ServicoPage />} />
       <Route path="/segmentos" element={<SegmentosIndex />} />
       <Route path="/segmentos/:slug" element={<SegmentoPage />} />
-      <Route path="/informacoes/:slug" element={<InformacoesLandingPage />} />
       <Route path="/blog" element={<BlogIndex />} />
       <Route path="/blog/:slug" element={<BlogPost />} />
       <Route path="/preview/melhorada" element={<Preview1Melhorada />} />

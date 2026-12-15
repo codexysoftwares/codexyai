@@ -1,7 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { landingPages } from "../src/data/landingPages";
 import { blogPosts } from "../src/data/blogPosts";
 import { servicePages } from "../src/data/services";
 import { segments } from "../src/data/segments";
@@ -48,13 +47,7 @@ const blogRoutes = [
   })),
 ];
 
-const landingRoutes = landingPages.map((page) => ({
-  path: `/informacoes/${page.slug}/`,
-  priority: "0.8",
-  lastmod: page.updatedAt,
-}));
-
-const urls = [...staticRoutes, ...landingRoutes, ...blogRoutes]
+const urls = [...staticRoutes, ...blogRoutes]
   .map(
     ({ path: routePath, priority, lastmod }) => `  <url>
     <loc>${SITE_URL}${routePath}</loc>
@@ -71,4 +64,4 @@ ${urls}
 `;
 
 fs.writeFileSync(path.join(distDir, "sitemap.xml"), sitemap, "utf-8");
-console.log(`Generated sitemap.xml with ${staticRoutes.length + landingRoutes.length + blogRoutes.length} URLs`);
+console.log(`Generated sitemap.xml with ${staticRoutes.length + blogRoutes.length} URLs`);

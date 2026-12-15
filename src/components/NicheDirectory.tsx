@@ -73,7 +73,7 @@ const NicheDirectory = () => {
           {NICHES.map((niche) => (
             <a
               key={niche.slug}
-              href={`/informacoes/chatbot-para-${niche.slug}-sao-paulo-sp/`}
+              href={`/segmentos/${niche.slug}/`}
               className="group inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary/40 px-4 py-2 text-sm font-medium text-tech-gray transition-colors hover:border-accent hover:bg-accent/10 hover:text-primary"
             >
               {niche.label}
@@ -84,7 +84,7 @@ const NicheDirectory = () => {
 
         <p className="mt-8 text-center">
           <a href="/segmentos/" className="font-semibold text-accent underline-offset-4 hover:underline">
-            Ver todos os segmentos e cidades atendidas
+            Ver todos os segmentos
           </a>
         </p>
       </div>

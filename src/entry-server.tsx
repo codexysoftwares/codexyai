@@ -3,7 +3,6 @@ import { renderToString } from "react-dom/server";
 import { StaticRouter } from "react-router-dom/server";
 import { HelmetProvider, type HelmetServerState } from "react-helmet-async";
 import { AppProviders, AppRoutes } from "./App";
-import { landingPages } from "./data/landingPages";
 import { blogPosts } from "./data/blogPosts";
 import { servicePages } from "./data/services";
 import { segments } from "./data/segments";
@@ -18,7 +17,6 @@ export const prerenderRoutes = [
   ...servicePages.map((service) => `/servicos/${service.slug}`),
   "/segmentos",
   ...segments.map((segment) => `/segmentos/${segment.slug}`),
-  ...landingPages.map((page) => `/informacoes/${page.slug}`),
   "/blog",
   ...blogPosts.map((post) => `/blog/${post.slug}`),
   "/parceiros/doctorchatbot",

@@ -11,7 +11,7 @@ const WHATSAPP_MESSAGE = "Olá! Vi os segmentos atendidos pela CODEXY e quero um
 
 const SegmentosIndex = () => {
   const title = "Chatbot de WhatsApp por Segmento de Negócio | CODEXY";
-  const description = `Chatbot de WhatsApp para ${segments.length} tipos de negócio: clínicas, salões, restaurantes, escritórios, oficinas e mais. Escolha o seu segmento e a sua cidade.`;
+  const description = `Chatbot de WhatsApp para ${segments.length} tipos de negócio: clínicas, salões, restaurantes, escritórios, oficinas e mais. Escolha o seu segmento.`;
   const ogImage = `${SITE_URL}/logo.png`;
 
   const schema = {
@@ -68,7 +68,7 @@ const SegmentosIndex = () => {
         <PageHero
           eyebrow="Chatbot por segmento"
           title="Chatbot de WhatsApp para o seu tipo de negócio"
-          subtitle="Cada segmento atende de um jeito. Escolha o seu para ver os problemas de atendimento mais comuns, o que o chatbot resolve e as cidades atendidas."
+          subtitle="Cada segmento atende de um jeito. Escolha o seu para ver os problemas de atendimento mais comuns, e o que o chatbot resolve."
           whatsappMessage={WHATSAPP_MESSAGE}
           breadcrumb={[{ label: "Início", href: "/" }, { label: "Segmentos" }]}
         />
@@ -84,7 +84,6 @@ const SegmentosIndex = () => {
                   >
                     <span>
                       <span className="block font-bold text-primary group-hover:text-accent">{segment.name}</span>
-                      <span className="text-sm text-tech-gray">{segment.cities.length} cidades</span>
                     </span>
                     <ArrowRight className="h-4 w-4 flex-shrink-0 text-accent" aria-hidden="true" />
                   </a>
