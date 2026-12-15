@@ -71,12 +71,19 @@ function slugifyHeading(text: string): string {
 }
 
 function getHeadings(post: BlogPostData) {
+  if (post.html) {
+    return Array.from(post.html.matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)).map((m) => ({ id: m[1], text: m[2].replace(/<[^>]+>/g, "") }));
+  }
   return post.content
     .filter((block) => block.type === "heading" && block.text)
     .map((block) => ({ text: block.text as string, id: slugifyHeading(block.text as string) }));
 }
 
 function estimateReadingMinutes(post: BlogPostData): number {
+  if (post.html) {
+    const htmlWords = post.html.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+    return Math.max(1, Math.round(htmlWords / WORDS_PER_MINUTE));
+  }
   const words = post.content
     .map((block) => block.text ?? (block.items ?? []).join(" "))
     .join(" ")
@@ -122,7 +129,7 @@ const BlogPost = () => {
     headline: post.title,
     description: post.seo.description,
     datePublished: post.publishedAt,
-    dateModified: post.publishedAt,
+    dateModified: post.updatedAt ?? post.publishedAt,
     url: pageUrl,
     mainEntityOfPage: pageUrl,
     image: ogImageUrl,
@@ -270,8 +277,8 @@ const BlogPost = () => {
 
         <div className="grid gap-10 lg:grid-cols-[1fr_320px]">
           <article className="min-w-0">
-            {visual(post.slug) && <div dangerouslySetInnerHTML={{ __html: visual(post.slug) }} />}
-            {post.content.map((block, index) => (
+            {post.html ? <div dangerouslySetInnerHTML={{ __html: post.html }} /> : visual(post.slug) && <div dangerouslySetInnerHTML={{ __html: visual(post.slug) }} />}
+            {!post.html && post.content.map((block, index) => (
               <Fragment key={index}>
               {index === ebookCtaAt && <EbookInlineCta />}
               {((): ReactNode => {
@@ -303,7 +310,7 @@ const BlogPost = () => {
               })()}
               </Fragment>
             ))}
-            {ebookCtaAt >= post.content.length && <EbookInlineCta />}
+            {!post.html && ebookCtaAt >= post.content.length && <EbookInlineCta />}
 
             {post.partner && (
               <div className="relative mt-10 overflow-hidden rounded-3xl border border-[#e11919]/20 bg-[#fffaf5] p-7 shadow-[0_18px_50px_rgba(225,25,25,0.12)] sm:p-9">
@@ -327,7 +334,7 @@ const BlogPost = () => {
               </div>
             )}
 
-            <div className="mt-12 rounded-2xl bg-secondary/50 p-8 text-center">
+            <div className={post.html ? "hidden" : "mt-12 rounded-2xl bg-secondary/50 p-8 text-center"}>
               <h2 className="mb-3 text-xl font-bold text-primary">
                 Quer automatizar o atendimento da sua empresa?
               </h2>
@@ -353,7 +360,7 @@ const BlogPost = () => {
               </div>
             </div>
 
-            {post.faq && post.faq.length > 0 && (
+            {!post.html && post.faq && post.faq.length > 0 && (
               <div className="mt-12">
                 <h2 className="mb-6 text-2xl font-bold text-primary">Perguntas frequentes</h2>
                 <Accordion type="single" collapsible>

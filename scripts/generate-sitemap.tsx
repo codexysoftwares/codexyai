@@ -43,7 +43,7 @@ const blogRoutes = [
   ...blogPosts.map((post) => ({
     path: `/blog/${post.slug}/`,
     priority: "0.6",
-    lastmod: post.publishedAt,
+    lastmod: post.updatedAt ?? post.publishedAt,
   })),
 ];
 
