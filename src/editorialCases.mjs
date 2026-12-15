@@ -284,6 +284,196 @@ const cases={
       ]
     ],
     "lesson": "Com o mesmo potencial bruto, comece pelo processo mais fácil de conferir e desfazer. Desconte o tempo de revisão do piloto."
+  },
+  "site-em-wordpress-ou-sob-medida-como-decidir": {
+    "title": "O mais barato na entrega continua barato em dois anos?",
+    "context": "Uma empresa compara um site em WordPress com plugins pagos e um site sob medida para páginas institucionais.",
+    "steps": [
+      [
+        "Criação",
+        "WordPress sai por R$ 1.800. Sob medida sai por R$ 3.800."
+      ],
+      [
+        "24 meses",
+        "WordPress soma 24 × R$ 150 em plugins e suporte (R$ 3.600). Sob medida soma 24 × R$ 40 de hospedagem (R$ 960)."
+      ],
+      [
+        "Total em 2 anos",
+        "WordPress chega a R$ 5.400. Sob medida fecha em R$ 4.760."
+      ]
+    ],
+    "lesson": "Some criação, licenças e manutenção em 24 meses antes de assinar. Se a equipe publica artigos todo dia, avalie também a autonomia do editor."
+  },
+  "loja-virtual-propria-ou-marketplace-o-que-compensa": {
+    "title": "Onde sobra mais margem em 100 pedidos no mês?",
+    "context": "Uma loja vende 100 pedidos de R$ 120 (R$ 12.000 de faturamento) e compara vender no marketplace ou em loja própria.",
+    "steps": [
+      [
+        "Marketplace",
+        "Comissão de 16% consome R$ 1.920 sem exigir verba fixa de divulgação."
+      ],
+      [
+        "Loja própria",
+        "Soma R$ 350 de plataforma, R$ 480 de taxa de pagamento (4%) e R$ 600 de anúncios."
+      ],
+      [
+        "Comparação",
+        "Loja própria custa R$ 1.430 no mês, mas depende de trazer o próprio tráfego."
+      ]
+    ],
+    "lesson": "Teste com seu ticket médio e sua taxa real de comissão. Se o anúncio dobrar para vender os mesmos 100 pedidos, o marketplace volta a empatar."
+  },
+  "aplicativo-proprio-para-empresa-quando-realmente-vale": {
+    "title": "Quantos clientes realmente voltariam ao aplicativo?",
+    "context": "Uma loja atende 200 clientes por mês e avalia se investe em um aplicativo instalado no celular.",
+    "steps": [
+      [
+        "Frequência",
+        "170 clientes (85%) compram uma vez por ano. Só 30 (15%) compram todo mês."
+      ],
+      [
+        "Atrito",
+        "Quem compra raramente evita baixar um aplicativo só para um pedido."
+      ],
+      [
+        "Alternativa",
+        "Um site rápido no celular atende os 200 sem exigir instalação."
+      ]
+    ],
+    "lesson": "Conte quantos clientes compram de você mais de uma vez por trimestre. Sem uso recorrente, o site costuma resolver antes do aplicativo."
+  },
+  "ideia-de-app-como-validar-antes-de-gastar-com-codigo": {
+    "title": "Quanto custa descobrir que o cliente não pagaria?",
+    "context": "Um empreendedor compara programar o aplicativo inteiro logo de início com testar a demanda usando um protótipo clicável.",
+    "steps": [
+      [
+        "Teste enxuto",
+        "Protótipo e formulário custam R$ 800 e ficam prontos em duas semanas."
+      ],
+      [
+        "Entrevistas",
+        "De 40 potenciais clientes entrevistados, só 3 aceitam pagar pelo serviço."
+      ],
+      [
+        "Diferença",
+        "Evitar o desenvolvimento inicial de R$ 28.000 preserva R$ 27.200 para ajustar a oferta."
+      ]
+    ],
+    "lesson": "Antes de contratar programação, mostre telas simples a 20 clientes reais e peça um compromisso concreto, como pré-cadastro ou reserva."
+  },
+  "whatsapp-business-ou-api-oficial-qual-escolher": {
+    "title": "Quando um único celular trava o atendimento?",
+    "context": "Uma loja recebe 45 conversas simultâneas na segunda-feira de manhã e tem três pessoas no comercial.",
+    "steps": [
+      [
+        "WhatsApp Business",
+        "Os três disputam a mesma tela e mensagens ficam sem dono claro."
+      ],
+      [
+        "API oficial",
+        "As 45 conversas se dividem em três filas de 15, com registro por atendente."
+      ],
+      [
+        "Custo fixo",
+        "A API exige ferramenta de atendimento e cobrança por conversas iniciadas pela empresa."
+      ]
+    ],
+    "lesson": "Meça quantas conversas esperam mais de 15 minutos no horário de pico. Se uma pessoa dá conta sozinha, o aplicativo gratuito ainda atende."
+  },
+  "erp-crm-ou-sistema-sob-medida-qual-escolher": {
+    "title": "Comprar pronto ou mandar fazer do zero?",
+    "context": "Uma empresa de serviços precisa emitir propostas, controlar parcelas e acompanhar clientes no primeiro ano.",
+    "steps": [
+      [
+        "Sistema pronto",
+        "Assinatura de R$ 290 por mês soma R$ 3.480 no primeiro ano e começa na mesma semana."
+      ],
+      [
+        "Sob medida",
+        "Construção de R$ 18.000 mais R$ 300 por mês de servidor chega a R$ 21.600 no primeiro ano."
+      ],
+      [
+        "Critério",
+        "Sob medida só se justifica quando o processo central não cabe em nenhum plano pronto."
+      ]
+    ],
+    "lesson": "Liste suas dez tarefas diárias e teste duas ferramentas prontas por 14 dias. Só encomende código próprio para o que realmente gera gargalo."
+  },
+  "quem-e-dono-do-codigo-do-sistema-que-voce-contrata": {
+    "title": "O que acontece se o fornecedor encerrar o contrato?",
+    "context": "Duas empresas contratam sistemas parecidos, mas apenas uma negocia a entrega do repositório e das contas em seu nome.",
+    "steps": [
+      [
+        "Sem cláusula",
+        "Código, domínio e servidor ficam na conta do fornecedor e a troca trava a operação."
+      ],
+      [
+        "Com cessão",
+        "Repositório, banco de dados e hospedagem ficam na conta da contratante desde o início."
+      ],
+      [
+        "Verificação",
+        "A entrega só é aprovada depois que outro técnico consegue baixar e rodar o projeto."
+      ]
+    ],
+    "lesson": "Peça por escrito, antes do pagamento, em qual conta ficarão o código, o domínio e o banco de dados ao final de cada etapa."
+  },
+  "como-contratar-desenvolvimento-de-software-com-seguranca": {
+    "title": "Pagamento único ou entregas verificáveis por etapa?",
+    "context": "Uma empresa compara dois modelos de contrato para um sistema de pedidos orçado em R$ 15.000.",
+    "steps": [
+      [
+        "Sem marcos",
+        "Metade na assinatura e metade no fim, sem critérios objetivos para aprovar o resultado."
+      ],
+      [
+        "Por etapas",
+        "Três entregas de R$ 5.000: cadastro, pedidos e relatórios, cada uma testada em ambiente real."
+      ],
+      [
+        "Controle",
+        "Se a primeira etapa atrasar ou fugir do escopo, o ajuste ocorre antes de gastar o restante."
+      ]
+    ],
+    "lesson": "Divida o contrato em etapas curtas e escreva o que precisa funcionar em cada entrega para liberar o pagamento."
+  },
+  "portal-do-cliente-quando-vale-criar-uma-area-logada": {
+    "title": "Seus clientes precisam de senha ou de um link direto?",
+    "context": "Uma empresa recebe pedidos frequentes de segunda via de boleto e status de entrega pelo WhatsApp.",
+    "steps": [
+      [
+        "Área logada",
+        "Exige cadastro, recuperação de senha e manutenção de contas para cada cliente."
+      ],
+      [
+        "Link com código",
+        "Um link temporário ou consulta por CPF e pedido entrega o documento sem senha."
+      ],
+      [
+        "Quando logar",
+        "O portal com login compensa quando o cliente consulta histórico e envia arquivos toda semana."
+      ]
+    ],
+    "lesson": "Anote por duas semanas os cinco pedidos mais repetidos dos clientes. Se forem consultas simples, teste um link direto antes de criar login."
+  },
+  "manutencao-de-software-por-que-sistema-parado-sai-caro": {
+    "title": "Quanto custa esperar o sistema parar para mexer nele?",
+    "context": "Uma distribuidora compara seis meses sem manutenção com um plano mensal de atualizações preventivas.",
+    "steps": [
+      [
+        "Sem manutenção",
+        "Uma falha para o faturamento por dois dias (R$ 3.600) e exige correção emergencial de R$ 1.400."
+      ],
+      [
+        "Preventiva",
+        "Seis meses de acompanhamento a R$ 350 somam R$ 2.100 com backups e atualizações em dia."
+      ],
+      [
+        "Resultado",
+        "A parada inesperada custa R$ 5.000 contra R$ 2.100 do cuidado programado."
+      ]
+    ],
+    "lesson": "Calcule quanto custa um dia de operação parada na sua empresa e compare esse valor com o custo semestral de manutenção preventiva."
   }
 }
 const escape = value => value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
