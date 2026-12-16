@@ -38,9 +38,12 @@ const staticRoutes: SitemapRoute[] = [
   { path: "/ebook/", priority: "0.7", lastmod: "2026-11-23" },
 ];
 
+// URLs que já têm 301 (lote 1 SEO): fora do sitemap, o post continua no repositório.
+const redirecionadas = new Set<string>(JSON.parse(fs.readFileSync(path.join(__dirname, "sitemap-excluir-301.json"), "utf-8")));
+
 const blogRoutes = [
   { path: "/blog/", priority: "0.6" },
-  ...blogPosts.map((post) => ({
+  ...blogPosts.filter((post) => !redirecionadas.has(`/blog/${post.slug}/`)).map((post) => ({
     path: `/blog/${post.slug}/`,
     priority: "0.6",
     lastmod: post.updatedAt ?? post.publishedAt,
